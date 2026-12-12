@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOVA Gift Card Offer (demo)</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at top,#26211a,#080808 45%) #080808;color:#f6f4ee;font-family:Arial,Helvetica,sans-serif;text-align:center}
+main{max-width:620px;margin:auto;padding:16px 36px}
+h1{font-size:80px;letter-spacing:5px;margin:0}
+.gold{color:#e3c994;letter-spacing:3px;font-weight:700}
+.sub{font-weight:400;font-size:20px;letter-spacing:9px}
+section{border:1px solid #5c4f36;border-radius:40px;background:#181818;padding:45px 7%}
+h2{font-size:clamp(30px,8vw,50px);line-height:1;margin:20px 0}
+p{color:#b5b2ac;line-height:1.5}
+.price{font-size:90px;font-weight:700;color:#e3c994;margin:35px 0 0;line-height:1}
+.cards{display:flex;gap:18px;margin:40px 0}
+.cards div{flex:1;border:1px solid #66583c;border-radius:24px;padding:28px 6px;font-size:14px;letter-spacing:2px;color:#b5b2ac}
+b{display:block;font-size:40px;color:#fff;margin-top:20px;letter-spacing:0}
+.total{border-top:1px solid #443c2b;padding-top:28px;color:#b5b2ac}
+.total b{margin:10px 0 30px}
+button{width:100%;padding:28px 10px;border:0;border-radius:50px;background:#a89670;color:#14110d;font-size:20px;font-weight:900}
+small{display:block;color:#999;margin-top:25px;line-height:1.6}
+label{display:block;text-align:left;margin:12px 0}
+input{display:block;width:100%;padding:14px;margin-top:4px;border-radius:10px;border:1px solid #66583c;background:#222;color:#fff;font-size:16px}
+form button{margin-top:12px}
+#msg{font-size:20px;color:#e3c994}
+section{background:linear-gradient(160deg,#211f1c,#111);box-shadow:0 30px 70px #000}
+h1{font-size:clamp(64px,18vw,104px)}
+button{background:linear-gradient(135deg,#f0d9a6,#a89670);cursor:pointer;transition:transform .15s,filter .15s}
+button:hover{filter:brightness(1.1);transform:translateY(-2px)}
+button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:3px}
+form:not([hidden]){margin-top:28px;border-top:1px solid #443c2b;padding-top:12px}
+#msg:not(:empty){border:1px dashed #e3c994;border-radius:16px;padding:18px}
+@media(max-width:480px){main{padding:12px}section{padding:32px 20px;border-radius:28px}.sub{font-size:15px;letter-spacing:6px}}
+</style>
+</head>
+<body>
+<main>
+<h1>NOVA</h1>
+<p class="gold sub">GIFT CARD OFFER</p>
+<section>
+  <p class="gold">EXCLUSIVE GIFT CARD OFFER</p>
+  <h2>£100 VOUCHER<br>GIFT CARD</h2>
+  <p>Get a £100 Voucher Gift Card and pay only £30.</p>
+  <p class="price">£30</p>
+  <p class="gold">PAY ONLY £30</p>
+  <form method="post" action="/checkout"><button>BUY NOW — TEST MODE</button></form>
+  <small>Demo storefront for a university project. NOVA is a fictional brand. Nothing is for sale and payments run in Stripe test mode, so no money is taken.</small>
+</section>
+</main>
+</body>
+</html>
